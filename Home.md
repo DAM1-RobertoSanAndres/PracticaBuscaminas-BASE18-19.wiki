@@ -1,4 +1,4 @@
-# **Introduccion:**
+# **Buscaminas de Roberto San Andrés Asensio**
 Este es un ejercicio de practica Java, donde he realizado un buscaminas simple.
 **Fecha:** 31/10/2018
 **Curso:** 2018/2019
